@@ -113,6 +113,7 @@ export const services = [
   },
   {
     title: "Non-Insured Services",
+    href: "/services/drivers-medical",
     icon: FileText,
     description:
       "Medical assessments, forms, and documentation for services that may not be covered by provincial health insurance.",
