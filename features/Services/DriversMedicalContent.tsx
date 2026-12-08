@@ -7,20 +7,20 @@ import { appointments } from "@/lib/atoms";
 import { doctors } from "@/constants/helper";
 
 const serviceItems = [
-  { icon: Stethoscope, title: "The medical exam", line: "a family physician examines you and goes through your health history for the driver's medical." },
-  { icon: ClipboardList, title: "Your Alberta form", line: "we complete the medical form Alberta asked you for." },
-  { icon: MessageCircle, title: "Questions about your health and driving", line: "if something in your health affects driving, your doctor talks it through with you plainly." },
+  { icon: Stethoscope, title: "The medical exam", line: "A family physician examines you and goes through your health history for the driver's medical." },
+  { icon: ClipboardList, title: "Your Alberta form", line: "We complete the medical form Alberta asked you for." },
+  { icon: MessageCircle, title: "Questions about your health and driving", line: "If something in your health affects driving, your doctor talks it through with you plainly." },
 ];
 
 const steps = [
-  { title: "Call or book online", line: "call 403-900-5551 or use our online booking page." },
-  { title: "Bring your Alberta form", line: "bring the form or letter Alberta sent you." },
-  { title: "See your family physician", line: "your doctor does the exam and completes the form." },
+  { title: "Call or book online", line: "Call 403-900-5551 or use our online booking page." },
+  { title: "Bring your Alberta form", line: "Bring the form or letter Alberta sent you." },
+  { title: "See your family physician", line: "Your doctor does the exam and completes the form." },
 ];
 
 const tiles = [
-  { icon: Wallet, title: "You pay the clinic directly", line: "a driver's medical is not covered by Alberta Health. You can ask your own insurer whether they refund it." },
-  { icon: CircleParking, title: "Free parking", line: "we're on Canada Olympic Common, with free on-site parking." },
+  { icon: Wallet, title: "You pay the clinic directly", line: "A driver's medical is not covered by Alberta Health. You can ask your own insurer whether they refund it." },
+  { icon: CircleParking, title: "Free parking", line: "We're on Canada Olympic Common, with free on-site parking." },
   { icon: CalendarDays, title: "Open Saturdays", line: "Saturday, 10 AM to 4 PM, as well as weekdays." },
 ];
 
