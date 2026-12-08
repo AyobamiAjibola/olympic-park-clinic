@@ -10,16 +10,16 @@ import { appointments } from "@/lib/atoms";
 import { doctors } from "@/constants/helper";
 
 const serviceItems = [
-  { icon: ClipboardCheck, title: "Pap tests and cervical screening", line: "routine cervical screening with your family doctor." },
-  { icon: Baby, title: "Prenatal care", line: "prenatal care with your family doctor." },
-  { icon: HeartPulse, title: "Menopause support", line: "care for the changes and symptoms of menopause." },
-  { icon: Stethoscope, title: "UTIs, yeast infections and hormonal care", line: "a visit with your family doctor for these common concerns." },
+  { icon: ClipboardCheck, title: "Pap tests and cervical screening", line: "Routine cervical screening with your family doctor." },
+  { icon: Baby, title: "Prenatal care", line: "Prenatal care with your family doctor." },
+  { icon: HeartPulse, title: "Menopause support", line: "Care for the changes and symptoms of menopause." },
+  { icon: Stethoscope, title: "UTIs, yeast infections and hormonal care", line: "A visit with your family doctor for these common concerns." },
 ];
 
 const steps = [
-  { title: "Walk in or book", line: "walk in, or book a visit online or by phone." },
-  { title: "Choose your doctor", line: "see a female family doctor if you prefer." },
-  { title: "Care that continues", line: "your family doctor looks after you at every stage of life." },
+  { title: "Walk in or book", line: "Walk in, or book a visit online or by phone." },
+  { title: "Choose your doctor", line: "See a female family doctor if you prefer." },
+  { title: "Care that continues", line: "Your family doctor looks after you at every stage of life." },
 ];
 
 const doctorCards = [
@@ -28,8 +28,8 @@ const doctorCards = [
 ];
 
 const visitDetails = [
-  { icon: DoorOpen, title: "Walk-in or booked", line: "come in, or book ahead online or by phone." },
-  { icon: CarFront, title: "Free parking", line: "we're at Olympic Park in NW Calgary, with free parking." },
+  { icon: DoorOpen, title: "Walk-in or booked", line: "Come in, or book ahead online or by phone." },
+  { icon: CarFront, title: "Free parking", line: "We're at Olympic Park in NW Calgary, with free parking." },
   { icon: CalendarDays, title: "Open Saturdays", line: "Saturday, 10 AM to 4 PM, as well as weekdays." },
 ];
 
