@@ -1,12 +1,38 @@
 "use client";
 
-import { Phone, CheckCircle2 } from "lucide-react";
+import Image from "next/image";
+import {
+  Baby, CalendarDays, CarFront, CheckCircle2, ClipboardCheck, DoorOpen,
+  HeartPulse, Phone, Stethoscope,
+} from "lucide-react";
 import { useSetAtom } from "jotai";
 import { appointments } from "@/lib/atoms";
-import { BOOKING_LINK } from "@/constants/helper";
+import { doctors } from "@/constants/helper";
 
-const serviceItems = [["Pap tests and cervical screening", "routine cervical screening with your family doctor."], ["Prenatal care", "prenatal care with your family doctor."], ["Menopause support", "care for the changes and symptoms of menopause."], ["UTIs, yeast infections and hormonal care", "a visit with your family doctor for these common concerns."]];
-const expectations = [["A female family doctor", "Dr. Lynder Alole (MBBS, FWACP, CCFP) is one of our family physicians. She believes in building lasting relationships with her patients and supporting them through every stage of life."], ["One clinic for the whole family", "male and female physicians, patients of all ages, and walk-in or booked visits."], ["Easy to get to", "we're at Olympic Park in NW Calgary, with free parking."]];
+const serviceItems = [
+  { icon: ClipboardCheck, title: "Pap tests and cervical screening", line: "routine cervical screening with your family doctor." },
+  { icon: Baby, title: "Prenatal care", line: "prenatal care with your family doctor." },
+  { icon: HeartPulse, title: "Menopause support", line: "care for the changes and symptoms of menopause." },
+  { icon: Stethoscope, title: "UTIs, yeast infections and hormonal care", line: "a visit with your family doctor for these common concerns." },
+];
+
+const steps = [
+  { title: "Walk in or book", line: "walk in, or book a visit online or by phone." },
+  { title: "Choose your doctor", line: "see a female family doctor if you prefer." },
+  { title: "Care that continues", line: "your family doctor looks after you at every stage of life." },
+];
+
+const doctorCards = [
+  { name: "Dr. Lynder Alole", credentials: "MBBS, FWACP, CCFP · family physician.", line: "She believes in building lasting relationships with her patients and supporting them through every stage of life." },
+  { name: "Dr. Jacob Eze", credentials: "MD, MRCGP, LMCC, CCFP · family physician" },
+];
+
+const visitDetails = [
+  { icon: DoorOpen, title: "Walk-in or booked", line: "come in, or book ahead online or by phone." },
+  { icon: CarFront, title: "Free parking", line: "we're at Olympic Park in NW Calgary, with free parking." },
+  { icon: CalendarDays, title: "Open Saturdays", line: "Saturday, 10 AM to 4 PM, as well as weekdays." },
+];
+
 const questions = [["Can I see a female doctor?", "Yes. Dr. Lynder Alole is a female family physician here. Call 403-900-5551 and ask for a visit with her."], ["Are you accepting new patients?", "Yes. Our physicians are accepting new patients for ongoing family care."], ["Can I walk in?", "Walk-ins are welcome based on daily availability. Please call 403-900-5551 before coming in to confirm the current wait time."], ["Are you open on weekends?", "Saturdays, 10 AM to 4 PM. We're closed on Sundays."], ["Is this an emergency clinic?", "No. For medical emergencies, call 911 or go to the nearest emergency department."]];
 
 function Accordion({ items }: { items: string[][] }) {
@@ -62,22 +88,84 @@ export default function WomensHealthContent() {
         </div>
       </div>
     </section>
-    <section className="px-5 py-20 lg:px-16">
+    <section className="px-5 py-12 sm:py-16 lg:px-16">
       <div className="mx-auto max-w-7xl">
-        <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.25em] text-main-light">{"Women's health care"}</p>
-          <h2 className="mt-4 text-4xl font-black text-main sm:text-5xl">Care for every stage of life</h2>
+        <p className="text-sm font-bold uppercase tracking-[0.25em] text-main-light">{"Women's health care"}</p>
+        <h2 className="mt-3 text-3xl font-black text-main sm:text-4xl">Care for every stage of life</h2>
+        <div className="mt-7 grid gap-4 md:grid-cols-2">
+          {serviceItems.map(({ icon: Icon, title, line }) => (
+            <article key={title} className="flex items-start gap-4 rounded-2xl border border-main/15 bg-white p-5 shadow-sm sm:p-6">
+              <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-main-lightest text-main-light">
+                <Icon aria-hidden="true" className="size-6" />
+              </span>
+              <div>
+                <h3 className="text-xl font-bold text-main">{title}</h3>
+                <p className="mt-2 leading-7 text-slate-600">{line}</p>
+              </div>
+            </article>
+          ))}
         </div>
-        <Accordion items={serviceItems} />
       </div>
     </section>
-    <section className="px-5 pb-20 lg:px-16">
+    <section className="bg-[#f4f8ff] px-5 py-12 sm:py-16 lg:px-16">
       <div className="mx-auto max-w-7xl">
-        <h2 className="text-4xl font-black text-main sm:text-5xl">What to expect</h2>
-        <Accordion items={expectations} />
+        <p className="text-sm font-bold uppercase tracking-[0.25em] text-main-light">How it works</p>
+        <h2 className="mt-3 text-3xl font-black text-main sm:text-4xl">Getting seen is simple</h2>
+        <ol className="mt-8 grid gap-6 md:grid-cols-3">
+          {steps.map(({ title, line }, index) => (
+            <li key={title} className="flex items-start gap-4">
+              <span aria-hidden="true" className="flex size-12 shrink-0 items-center justify-center rounded-full bg-main text-xl font-black text-white">{index + 1}</span>
+              <div>
+                <h3 className="text-xl font-bold text-main">{title}</h3>
+                <p className="mt-1 leading-7 text-slate-600">{line}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
-    <section className="px-5 pb-20 lg:px-16">
+    <section className="px-5 py-12 sm:py-16 lg:px-16">
+      <div className="mx-auto max-w-7xl">
+        <p className="text-sm font-bold uppercase tracking-[0.25em] text-main-light">Your doctors</p>
+        <h2 className="mt-3 text-3xl font-black text-main sm:text-4xl">A female family doctor, and a whole-family clinic</h2>
+        <div className="mt-7 grid gap-4 md:grid-cols-2">
+          {doctorCards.map(({ name, credentials, line }) => {
+            const doctor = doctors.find((profile) => profile.name === name);
+            return (
+              <article key={name} className="flex flex-col items-start gap-4 rounded-2xl border border-main/15 p-6 sm:flex-row">
+                {doctor?.image ? (
+                  <Image src={doctor.image} alt="" width={80} height={80} className="size-20 shrink-0 rounded-full object-cover" />
+                ) : (
+                  <span aria-hidden="true" className="flex size-20 shrink-0 items-center justify-center rounded-full bg-main-lightest text-2xl font-bold text-main">{doctor?.initials}</span>
+                )}
+                <div>
+                  <h3 className="text-xl font-bold text-main">{name}</h3>
+                  <p className="mt-1 font-semibold text-main">{credentials}</p>
+                  {line && <p className="mt-3 leading-7 text-slate-600">{line}</p>}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+    <section className="bg-[#f1f9fa] px-5 py-12 sm:py-16 lg:px-16">
+      <div className="mx-auto max-w-7xl">
+        <h2 className="text-3xl font-black text-main sm:text-4xl">Good to know</h2>
+        <div className="mt-7 grid gap-4 md:grid-cols-3">
+          {visitDetails.map(({ icon: Icon, title, line }) => (
+            <article key={title} className="flex items-start gap-3 rounded-xl border border-main/10 bg-white p-5">
+              <Icon aria-hidden="true" className="mt-1 size-5 shrink-0 text-main-light" />
+              <div>
+                <h3 className="text-lg font-bold text-main">{title}</h3>
+                <p className="mt-1 leading-7 text-slate-600">{line}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+    <section className="px-5 py-12 sm:py-16 lg:px-16">
       <div className="mx-auto max-w-7xl">
         <h2 className="text-4xl font-black text-main sm:text-5xl">Questions</h2>
         <Accordion items={questions} />
