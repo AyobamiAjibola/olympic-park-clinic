@@ -86,6 +86,7 @@ export const services = [
   },
   {
     title: "Men's Health",
+    href: "/services/mens-health",
     icon: Activity,
     description:
       "Personalized care focused on men’s preventive, reproductive, and overall health needs.",
