@@ -9,16 +9,16 @@ import {
 import { doctors } from "@/constants/helper";
 
 const serviceItems = [
-  { icon: Stethoscope, title: "Prostate and urinary concerns", line: "frequent trips to the bathroom, a weak stream, or questions about your prostate. Your family doctor looks into it with you." },
-  { icon: MessageCircle, title: "Sexual and reproductive health", line: "a private visit to talk through sexual or reproductive health questions, with no judgement." },
-  { icon: ClipboardCheck, title: "Routine cancer screening", line: "your doctor tells you which screening tests make sense for your age and history, then arranges them." },
-  { icon: HeartPulse, title: "Checkups and lifestyle", line: "annual physicals, blood pressure, cholesterol and blood sugar, plus plain help with weight, sleep and stress." },
+  { icon: Stethoscope, title: "Prostate and urinary concerns", line: "Frequent trips to the bathroom, a weak stream, or questions about your prostate. Your family doctor looks into it with you." },
+  { icon: MessageCircle, title: "Sexual and reproductive health", line: "A private visit to talk through sexual or reproductive health questions, with no judgement." },
+  { icon: ClipboardCheck, title: "Routine cancer screening", line: "Your doctor tells you which screening tests make sense for your age and history, then arranges them." },
+  { icon: HeartPulse, title: "Checkups and lifestyle", line: "Annual physicals, blood pressure, cholesterol and blood sugar, plus plain help with weight, sleep and stress." },
 ];
 
 const steps = [
-  { title: "Walk in or book", line: "walk in, or book a visit online or by phone." },
-  { title: "Say what's on your mind", line: "tell your doctor what's bothering you, even if it feels awkward. They have heard it before." },
-  { title: "A plan, and a doctor who follows up", line: "tests if you need them, then the same family doctor for what comes next." },
+  { title: "Walk in or book", line: "Walk in, or book a visit online or by phone." },
+  { title: "Say what's on your mind", line: "Tell your doctor what's bothering you, even if it feels awkward. They have heard it before." },
+  { title: "A plan, and a doctor who follows up", line: "Tests if you need them, then the same family doctor for what comes next." },
 ];
 
 const doctorCards = [
@@ -27,8 +27,8 @@ const doctorCards = [
 ];
 
 const visitDetails = [
-  { icon: DoorOpen, title: "Walk-in or booked", line: "come in, or book ahead online or by phone." },
-  { icon: CarFront, title: "Free parking", line: "we're at Olympic Park, with free on-site parking." },
+  { icon: DoorOpen, title: "Walk-in or booked", line: "Come in, or book ahead online or by phone." },
+  { icon: CarFront, title: "Free parking", line: "We're at Olympic Park, with free on-site parking." },
   { icon: CalendarDays, title: "Open Saturdays", line: "Saturday, 10 AM to 4 PM, as well as weekdays." },
 ];
 
