@@ -171,35 +171,35 @@ const hours: Array<StoreHours | null> = [
 ];
 
 const holidays: Record<string, Holiday> = {
-  "2026-02-16": {
-    name: "Family Day",
-    closed: true,
-    message: "Happy Family Day",
-  },
+  // "2026-02-16": {
+  //   name: "Family Day",
+  //   closed: true,
+  //   message: "Happy Family Day",
+  // },
 
-  "2026-04-03": {
-    name: "Good Friday",
-    closed: true,
-    message: "Wishing you a peaceful Good Friday",
-  },
+  // "2026-04-03": {
+  //   name: "Good Friday",
+  //   closed: true,
+  //   message: "Wishing you a peaceful Good Friday",
+  // },
 
-  "2026-05-18": {
-    name: "Victoria Day",
-    closed: true,
-    message: "Happy Victoria Day",
-  },
+  // "2026-05-18": {
+  //   name: "Victoria Day",
+  //   closed: true,
+  //   message: "Happy Victoria Day",
+  // },
 
-  "2026-09-07": {
-    name: "Labour Day",
-    closed: true,
-    message: "Happy Labour Day",
-  },
+  // "2026-09-07": {
+  //   name: "Labour Day",
+  //   closed: true,
+  //   message: "Happy Labour Day",
+  // },
 
-  "2026-10-12": {
-    name: "Thanksgiving Day",
-    closed: true,
-    message: "Happy Thanksgiving",
-  },
+  // "2026-10-12": {
+  //   name: "Thanksgiving Day",
+  //   closed: true,
+  //   message: "Happy Thanksgiving",
+  // },
 
   "2026-12-25": {
     name: "Christmas Day",
@@ -207,11 +207,11 @@ const holidays: Record<string, Holiday> = {
     message: "Merry Christmas",
   },
 
-  "2026-12-26": {
-    name: "Boxing Day",
-    closed: true,
-    message: "Happy Boxing Day",
-  },
+  // "2026-12-26": {
+  //   name: "Boxing Day",
+  //   closed: true,
+  //   message: "Happy Boxing Day",
+  // },
 
   "2027-01-01": {
     name: "New Year's Day",
@@ -220,14 +220,14 @@ const holidays: Record<string, Holiday> = {
   },
 
   // Example: special holiday hours
-  "2026-12-24": {
-    name: "Christmas Eve",
-    closed: false,
-    open: 9,
-    close: 14,
-    openText: "9:00 AM",
-    closeText: "2:00 PM"
-  },
+  // "2026-12-24": {
+  //   name: "Christmas Eve",
+  //   closed: false,
+  //   open: 9,
+  //   close: 14,
+  //   openText: "9:00 AM",
+  //   closeText: "2:00 PM"
+  // },
 };
 
 const getDateKey = (date: Date) => {
