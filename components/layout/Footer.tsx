@@ -26,6 +26,12 @@ export function Footer() {
           <p className="text-base text-white/90">
             Thoughtful care for a healthier tomorrow.
           </p>
+          <a
+            href="https://brainwage.ca/"
+            className="inline-flex min-h-11 items-center self-start text-xs text-white/80 hover:text-white"
+          >
+            SEO by BrainWage
+          </a>
         </div>
 
         <nav>
