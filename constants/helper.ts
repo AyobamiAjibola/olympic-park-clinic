@@ -206,14 +206,14 @@ const holidays: Record<string, Holiday> = {
   "2026-12-25": {
     name: "Christmas Day",
     closed: true,
-    message: "Merry Christmas",
+    message: "Merry Christmas 🎄",
   },
 
-  // "2026-12-26": {
-  //   name: "Boxing Day",
-  //   closed: true,
-  //   message: "Happy Boxing Day",
-  // },
+  "2026-12-26": {
+    name: "Boxing Day",
+    closed: true,
+    message: "Happy Boxing Day",
+  },
 
   "2027-01-01": {
     name: "New Year's Day",
